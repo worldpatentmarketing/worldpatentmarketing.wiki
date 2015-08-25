@@ -1,4 +1,4 @@
-# [PRWeb Links](http://www.prweb.com)
+# PRWeb Links
 ## August 24, 2015
 * [The Next Texas Energy Boom Is Here - World Patent Marketing Introduces Power From Gravity, A Renewable Energy Invention](http://www.prweb.com/releases/worldpatentmarketing/power-from-gravity/prweb12880868.htm)
 * [As Taiwan's Advanced Semiconductor Engineering Industry Looks for Consolidation, World Patent Marketing Offers the Digital RF Load Tester to the Highest Bidder](http://www.prweb.com/releases/worldpatentmarketing/digital-rf-load-tester/prweb12880746.htm)
