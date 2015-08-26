@@ -2,3 +2,6 @@
 ## August 25, 2015
 * [Listen to Invention Talk on SoundCloud](https://worldpatentmarketing.net/invention-talk/)
 * [Donald Trump — World Patent Marketing Invention Lessons](https://worldpatentmarketing.net/invention-lessons/)
+* [South American Inventions: Untapped Potential](https://worldpatentmarketing.net/south-american-inventions/)
+* [World Patent Marketing Invention News On LinkedIn](https://worldpatentmarketing.net/invention-news-2/)
+* [World Patent Marketing Invention Ideas on Pinterest](https://worldpatentmarketing.net/invention-ideas/)
