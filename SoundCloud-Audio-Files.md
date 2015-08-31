@@ -1,3 +1,6 @@
+## August 31, 2015
+* [What Is The Patent Application Process Like?](https://soundcloud.com/worldpatentmarketing/what-is-the-patent-application-process-like)
+
 ## August 25, 2015
 * [Why Most Product Ideas and Inventions Fail](https://soundcloud.com/worldpatentmarketing/why-most-product-ideas-and-inventions-fail)
 
