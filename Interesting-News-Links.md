@@ -11,7 +11,7 @@
 * [Is Cannabis Biotech Zynerba the Hottest Post-IPO of 2015?](http://247wallst.com/healthcare-business/2015/08/10/is-cannabis-biotech-zynerba-the-hottest-post-ipo-of-2015/)
 * [Comment: The government's response to the cannabis petition is fatuous, dishonest and misleading](http://www.politics.co.uk/comment-analysis/2015/08/26/comment-the-government-s-response-to-the-cannabis-petition-i)
 * [Anne Arundel mulls options under state medical marijuana law](http://www.capitalgazette.com/news/government/ph-ac-cn-exec-medical-marijuana-0830-20150830-story.html)
-* [Oliver Sacks, Neurologist Who Wrote About the Brain’s Quirks, Dies at 82](http://www.nytimes.com/2015/08/31/science/oliver-sacks-dies-at-82-neurologist-and-author-explored-the-brains-quirks.html?_r=0
+* [Oliver Sacks, Neurologist Who Wrote About the Brain’s Quirks, Dies at 82](http://www.nytimes.com/2015/08/31/science/oliver-sacks-dies-at-82-neurologist-and-author-explored-the-brains-quirks.html?_r=0)
 
 ## August 28, 2015
 * [World Patent Marketing iOS app](https://itunes.apple.com/us/app/world-patent-marketing/id965972018?mt=8&&ign-mpt=uo%3D4)
