@@ -1,4 +1,15 @@
 # [WorldPatentMarketing.com Blog Articles](http://www.worldpatentmarketing.net)
+## September 2, 2015
+* [Sweepstakes Winner Announced](https://worldpatentmarketing.net/sweepstakes-winner/)
+
+## September 1, 2015
+* [Medical Inventions that Changed the World](https://worldpatentmarketing.net/medical-inventions/)
+* [Lessons from the American Inventors Who Built America](https://worldpatentmarketing.net/american-inventors/)
+* [Clothing Inventions on Display at WWD Magic](https://worldpatentmarketing.net/clothing-inventions/)
+* [World Patent Marketing Review on Bloomberg](https://worldpatentmarketing.net/world-patent-marketing-review/)
+* [The Snow Melter, The Must-Have Snow Removal Invention](https://worldpatentmarketing.net/snow-removal-invention/)
+* [World Patent Marketing Invention Stories on SlideShare](https://worldpatentmarketing.net/invention-stories/)
+* [Internet Invention Live Expert Chat Room Moves Forward](https://worldpatentmarketing.net/internet-invention/)
 ## August 27, 2015
 * [World Champion Moti Horenstein Joins World Patent Marketing Advisory Board](https://worldpatentmarketing.net/moti-horenstein/)
 
