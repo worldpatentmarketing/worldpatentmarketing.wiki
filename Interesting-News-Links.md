@@ -1,3 +1,18 @@
+## September 2, 2015
+* [Paralyzed man walks with help of robotic exoskeleton at UCLA](http://www.latimes.com/science/sciencenow/la-sci-sn-ekso-robotic-exoskeleton-ucla-20150831-story.html)
+* [WWE great Jimmy Snuka charged in cold-case murder of girlfriend](http://nypost.com/2015/09/01/wwe-great-jimmy-snuka-charged-in-cold-case-murder-of-girlfriend/)
+* [6 Inventions That Will Turn Your Breakfast Into A Pee-Wee Herman Fever Dream](http://www.fastcodesign.com/3050519/6-inventions-that-will-turn-your-breakfast-into-a-pee-wee-herman-fever-dream)
+* [NASA’s New Horizons may have a new target, far beyond Pluto](http://www.washingtonpost.com/news/speaking-of-science/wp/2015/09/01/nasas-new-horizons-may-have-a-new-target-far-beyond-pluto/)
+* [Even UFOs Are Following Trump (Despite Being Undocumented Aliens)](http://www.huffingtonpost.com/entry/donald-trumps-helicopter-followed-by-a-ufo-and-other-ufo-political-connections_55e094cae4b0b7a96338c1eb)
+* [9 Inventions To Make Your 9-5 Job Way Easier](http://www.bustle.com/articles/107639-9-inventions-to-make-your-9-5-job-way-easier)
+* [Drug-Industry Rule Would Raise Medicare Costs](http://www.wsj.com/articles/drug-industry-bill-would-raise-medicare-costs-1441063248)
+* [10 Dumbest Inventions Of All Time](http://www.huffingtonpost.co.uk/tom-hopkins/10-dumbest-inventions-of-all-time_b_8055018.html)
+* [Non-Apportioned Damages Awards Can Make Design Patents Highly Valuable](http://www.natlawreview.com/article/non-apportioned-damages-awards-can-make-design-patents-highly-valuable)
+* [Inside the Rise and Fall of NASA’s Beloved Worm Logo](http://www.wired.com/2015/09/nasa-graphics-standards-manual/)
+* [First on CNN: Trump met with CEO of Hispanic Chamber of Commerce](http://www.cnn.com/2015/09/01/politics/2016-donald-trump-hispanic-chamber-of-commerce/index.html)
+* [Dow nosedives 470 points on more China fears](http://money.cnn.com/2015/09/01/investing/stocks-plunge-china/index.html)
+* [Stupid Patent of the Month: A Drink Mixer Attacks the Internet of Things](https://www.eff.org/deeplinks/2015/08/stupid-patent-month-drink-mixer-attacks-internet-things)
+
 ## August 31, 2015
 * [Science issue: How to get a patent in the UAE](http://m.thenational.ae/arts-lifestyle/science-issue-how-to-get-a-patent-in-the-uae)
 * [Liftoff! We Have A Liftoff! NASA Fires Up Excitement With Social Media](http://www.forbes.com/sites/joannabelbey/2015/08/30/liftoff-we-have-a-liftoff-nasa-fires-up-excitement-with-social-media/)
