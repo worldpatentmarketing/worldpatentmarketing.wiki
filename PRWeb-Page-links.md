@@ -1,4 +1,10 @@
 # [PRWeb Links](http://www.prweb.com)
+## September 2, 2015
+* [World Patent Marketing Goes Vertical in Update to Mobile App with the Introduction of Your Lifelink, a Trendy New App Invention](http://www.prweb.com/releases/worldpatentmarketing/app-invention/prweb12860962.htm)
+* [Blind People and the Visually Impaired Can Depend on World Patent Marketing and the DeVone SmartPhone](http://www.prweb.com/releases/world-patent-marketing/devone/prweb12936590.htm)
+* [What Should You Be Watching As You Walk Alone At Night - World Patent Marketing's Hand Free Pocket Cop Invention](http://www.prweb.com/releases/world-patent-marketing/hand-free-pocket-cop/prweb12900550.htm)
+* [Behind The Scenes Of The Automotive Industry, World Patent Marketing Introduces Car Seat Alert](http://www.prweb.com/releases/world-patent-marketing/car-seat-alert/prweb12900543.htm)
+
 ## August 31, 2015
 * [Stakes So High As World Patent Marketing Introduces The Shanklet For Children](http://www.prweb.com/releases/world-patent-marketing/shanklet/prweb12900530.htm)
 * [Stock Swings Don't Shake Investors From World Patent Marketing As It Gets Ready To Introduce Patriot Power](http://www.prweb.com/releases/world-patent-marketing/patriot-power/prweb12914874.htm)
