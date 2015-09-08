@@ -1,4 +1,11 @@
 # [WorldPatentMarketing.com Blog Articles](http://www.worldpatentmarketing.net)
+## September 7, 2015
+* [Great Australian Inventors: Invention Thunder From Down Under](https://worldpatentmarketing.net/australian-inventors/)
+* [Find Invention Success, with World Patent Marketing on YouTube](https://worldpatentmarketing.net/invention-success/)
+* [Cooper Kindergarten and World Patent Marketing Promotes Educational Opportunities for Disadvantaged Youth](https://worldpatentmarketing.net/educational-opportunities/)
+* [Follow World Patent Marketing Invention News on Our Mobile App](https://worldpatentmarketing.net/invention-news-3/)
+* [Announcing World Patent Marketing Dollars! Earn and Spend on Your Invention Idea!](https://worldpatentmarketing.net/invention-idea-2)
+
 ## September 2, 2015
 * [Sweepstakes Winner Announced](https://worldpatentmarketing.net/sweepstakes-winner/)
 
