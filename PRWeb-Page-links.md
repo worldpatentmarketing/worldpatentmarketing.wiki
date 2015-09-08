@@ -1,4 +1,9 @@
 # [PRWeb Links](http://www.prweb.com)
+## September 7, 2015
+* [G-20 Countries and The Global Language Services Industry Would Be The Greatest Beneficiary Of World Patent Marketing's Translator Patent](http://www.prweb.com/releases/worldpatentmarketing/translator/prweb12922165.htm)
+* [The Ten Cities With The Worst Traffic Will See The Benefit From Akpemely, World Patent Marketing's New Traffic Light Invention](http://www.prweb.com/releases/worldpatentmarketing/akpemely/prweb12909490.htm)
+* [Startups Dash Into Hot Household Inventions Industry Just As World Patent Marketing Introduces The Curtain Hanger](http://www.prweb.com/releases/worldpatentmarketing/curtainhanger/prweb12914877.htm)
+
 ## September 2, 2015
 * [World Patent Marketing Goes Vertical in Update to Mobile App with the Introduction of Your Lifelink, a Trendy New App Invention](http://www.prweb.com/releases/worldpatentmarketing/app-invention/prweb12860962.htm)
 * [Blind People and the Visually Impaired Can Depend on World Patent Marketing and the DeVone SmartPhone](http://www.prweb.com/releases/world-patent-marketing/devone/prweb12936590.htm)
