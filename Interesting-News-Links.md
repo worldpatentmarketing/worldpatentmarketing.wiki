@@ -1,3 +1,20 @@
+## September 6, 2015
+* [The First Steps to Inventing](http://www.entrepreneur.com/article/79508)
+* [5 Steps for Turning Your Invention Ideas Into a Product](http://www.entrepreneur.com/article/77962)
+* [The 5 Mistakes Standing Between You and Your First Million](http://www.entrepreneur.com/article/249849)
+
+## September 5, 2015
+* [Chinese navy ships entered U.S. waters off Alaskan coast](http://www.cnn.com/2015/09/04/politics/china-ships-alaska-us-waters/index.html)
+* [Muslim flight attendant says she was suspended for refusing to serve alcohol](http://www.cnn.com/2015/09/05/travel/muslim-flight-attendant-feat/index.html)
+* [NASA is already booking commercial space flights](http://fortune.com/2015/09/04/nasa-commercial-flights/)
+* [Rising sea levels threaten NASA's launch sites: How the agency is responding](http://www.csmonitor.com/Science/2015/0905/Rising-sea-levels-threaten-NASA-s-launch-sites-How-the-agency-is-responding)
+* [NASA’s Comet Hitchhiker will help create a guide to the galaxy](http://www.theverge.com/2015/9/5/9262619/nasa-comet-hitchhiker-harpoons-tethers-asteroids)
+* [PICTURED: Is this 'clearest and WEIRDEST' UFO ever caught on camera?](http://www.express.co.uk/news/science/603054/PICTURED-Is-this-the-clearest-and-WEIRDEST-UFO-ever-caught-on-camera)
+* [Watch these awesome inventions for eating cereal that promise to make breakfast time more fun](http://home.bt.com/tech-gadgets/future-tech/watch-these-awesome-inventions-for-eating-cereal-that-promise-to-make-breakfast-time-more-fun-11364000744508)
+* [12 Completely Crazy Inventions That Actually Got Made](http://whatculture.com/science/12-completely-mental-inventions-that-actually-got-made.php)
+* [Stupid Patent of the Month: “Internet drink mixer” vs. everyone](http://arstechnica.com/tech-policy/2015/09/stupid-patent-of-the-month-internet-drink-mixer-vs-everyone/)
+* [What Are the 10 Greatest Inventions of Our Time?](http://www.scientificamerican.com/article/inventions-what-are-the-10-greatest-of-our-time/?page=1)
+
 ## September 2, 2015
 * [Paralyzed man walks with help of robotic exoskeleton at UCLA](http://www.latimes.com/science/sciencenow/la-sci-sn-ekso-robotic-exoskeleton-ucla-20150831-story.html)
 * [WWE great Jimmy Snuka charged in cold-case murder of girlfriend](http://nypost.com/2015/09/01/wwe-great-jimmy-snuka-charged-in-cold-case-murder-of-girlfriend/)
