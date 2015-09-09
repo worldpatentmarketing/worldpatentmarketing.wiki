@@ -1,3 +1,6 @@
+## September 10, 2015
+* [CNN'S Alina Machado speaks with Dr. Aileen Marty, who is traveling to West Africa to help fight the Ebola outbreak.](http://www.cnn.com/videos/health/2014/08/15/erin-dnt-machado-american-ebola-doctor.cnn)
+
 ## September 6, 2015
 * [The First Steps to Inventing](http://www.entrepreneur.com/article/79508)
 * [5 Steps for Turning Your Invention Ideas Into a Product](http://www.entrepreneur.com/article/77962)
