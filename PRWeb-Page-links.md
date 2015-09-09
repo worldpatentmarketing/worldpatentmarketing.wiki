@@ -1,4 +1,8 @@
 # [PRWeb Links](http://www.prweb.com)
+## September 8. 2015
+* [Japan Toilets Flush With Success After Hearing About World Patent Marketing's Toilet Tab Invention](http://www.prweb.com/releases/worldpatentmarketing/toilet-tab/prweb12922169.htm)
+* [World Patent Marketing Waits Until Labor Day To Announce A New Motorocycle Cleaning Invention Called Rid A Blue](http://www.prweb.com/releases/worldpatentmarketing/rid-a-blue/prweb12922168.htm)
+* [Technology Firms Tangle With World Patent Marketing Over The Optimal Smart Safety Outlet](http://www.prweb.com/releases/worldpatentmarketing/optimal-smart-safety-out/prweb12914885.htm)
 ## September 7, 2015
 * [G-20 Countries and The Global Language Services Industry Would Be The Greatest Beneficiary Of World Patent Marketing's Translator Patent](http://www.prweb.com/releases/worldpatentmarketing/translator/prweb12922165.htm)
 * [The Ten Cities With The Worst Traffic Will See The Benefit From Akpemely, World Patent Marketing's New Traffic Light Invention](http://www.prweb.com/releases/worldpatentmarketing/akpemely/prweb12909490.htm)
