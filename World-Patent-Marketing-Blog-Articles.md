@@ -1,4 +1,7 @@
 # [WorldPatentMarketing.com Blog Articles](http://www.worldpatentmarketing.net)
+# September 10, 2015
+* [World Patent Marketing Welcomes Aileen Marty as Newest Advisory Board Member](https://worldpatentmarketing.net/aileen-marty/)
+
 ## September 7, 2015
 * [Great Australian Inventors: Invention Thunder From Down Under](https://worldpatentmarketing.net/australian-inventors/)
 * [Find Invention Success, with World Patent Marketing on YouTube](https://worldpatentmarketing.net/invention-success/)
