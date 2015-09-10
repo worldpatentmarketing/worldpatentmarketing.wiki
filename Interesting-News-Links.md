@@ -8,8 +8,12 @@
 * [Make Me A Millionaire Inventor](http://www.cnbcprime.com/millionaire-inventor/)
 * [Could CNBC'S New 'Make Me A Millionaire Inventor' Ever Make Millionaires?](http://www.forbes.com/sites/hilarybrueck/2015/08/19/make-me-a-millionaire-inventor-may-not-live-up-to-its-name/)
 * [Petaluma inventor snares $50,000 on ‘Make Me a Millionaire Inventor’](http://www.suffieldtimes.com/us/petaluma-inventor-snares-50000-on-make-me-a-millionaire-inventor/59772/)
+* [Tucson's UFO Mystery Revealed](http://www.huffingtonpost.com/entry/when-ufos-become-ifos-how-disappointed-are-we_55e8a9f9e4b0c818f61b510e)
+* [Aliens & UFO Sightings: Fast 'UFO' Nearly Crashes Into Ryanair Jet, Pilot Acts Quickly to Avoid Object](http://www.latinpost.com/articles/77638/20150908/aliens-ufo-sightings-fast-ufo-nearly-crashes-into-ryanair-jet-pilot-acts-quickly-to-avoid-object-watch.htm)
+* [Why NASA Wants Microsoft’s HoloLens in Space](http://www.technologyreview.com/news/541126/why-nasa-wants-microsofts-hololens-in-space/)
+* [NASA's Europa Mission May Land on Ocean-Harboring Moon](http://www.space.com/30476-nasa-europa-mission-lander-possibility.html)
 
-## September 10, 2015
+## September 8, 2015
 * [CNN'S Alina Machado speaks with Dr. Aileen Marty, who is traveling to West Africa to help fight the Ebola outbreak.](http://www.cnn.com/videos/health/2014/08/15/erin-dnt-machado-american-ebola-doctor.cnn)
 
 ## September 6, 2015
