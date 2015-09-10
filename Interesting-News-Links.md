@@ -1,3 +1,14 @@
+## September 9. 2015
+* [Donald Trump to CNN: Donate the profits from your debate](http://money.cnn.com/2015/09/09/media/donald-trump-letter-to-cnn/index.html)
+* [Jeb Bush imitates Trump on 'Late Show'](http://www.cnn.com/videos/politics/2015/09/09/jeb-bush-stephen-colbert-donald-trump-orig-dlewis.the-late-show-with-stephen-colbert)
+* [Student Invention Targets Sex Assault on Campuses](http://www.wlos.com/news/features/top-stories/stories/Student-Invention-Targets-Sex-Assault-On-Campuses-201629.shtml)
+* [Mistakes that will doom your 'cant miss' million-dollar idea](http://www.cnbc.com/2015/09/09/invention-is-worth-a-million-ask-yourself-this.html)
+* [TiVo is trying to preserve its lucrative patent business by suing Samsung ](http://www.theverge.com/2015/9/8/9284091/tivo-samsung-dvr-patent-lawsuit)
+* [Toyota applies for patent that could lead to flying car](http://www.autonews.com/article/20150909/OEM03/150909868/toyota-applies-for-patent-that-could-lead-to-flying-car)
+* [Make Me A Millionaire Inventor](http://www.cnbcprime.com/millionaire-inventor/)
+* [Could CNBC'S New 'Make Me A Millionaire Inventor' Ever Make Millionaires?](http://www.forbes.com/sites/hilarybrueck/2015/08/19/make-me-a-millionaire-inventor-may-not-live-up-to-its-name/)
+* [Petaluma inventor snares $50,000 on ‘Make Me a Millionaire Inventor’](http://www.suffieldtimes.com/us/petaluma-inventor-snares-50000-on-make-me-a-millionaire-inventor/59772/)
+
 ## September 10, 2015
 * [CNN'S Alina Machado speaks with Dr. Aileen Marty, who is traveling to West Africa to help fight the Ebola outbreak.](http://www.cnn.com/videos/health/2014/08/15/erin-dnt-machado-american-ebola-doctor.cnn)
 
