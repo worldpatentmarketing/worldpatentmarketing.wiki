@@ -1,4 +1,4 @@
-## September 9. 2015
+## September 10, 2015
 * [Donald Trump to CNN: Donate the profits from your debate](http://money.cnn.com/2015/09/09/media/donald-trump-letter-to-cnn/index.html)
 * [Jeb Bush imitates Trump on 'Late Show'](http://www.cnn.com/videos/politics/2015/09/09/jeb-bush-stephen-colbert-donald-trump-orig-dlewis.the-late-show-with-stephen-colbert)
 * [Student Invention Targets Sex Assault on Campuses](http://www.wlos.com/news/features/top-stories/stories/Student-Invention-Targets-Sex-Assault-On-Campuses-201629.shtml)
